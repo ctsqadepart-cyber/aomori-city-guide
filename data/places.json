@@ -1,0 +1,975 @@
+{
+  "title": "青森・新青森",
+  "overview": {
+    "center": [
+      140.729,
+      40.786
+    ],
+    "span": 36200,
+    "depth": 34500
+  },
+  "areas": [
+    {
+      "id": "bay",
+      "names": {
+        "zh-Hant": "青森站・港灣",
+        "ja": "青森駅・ベイエリア",
+        "en": "Aomori Station & Waterfront"
+      },
+      "marker": [
+        140.741,
+        40.838
+      ],
+      "mode": "aerial",
+      "stops": [
+        "aspam",
+        "nebuta",
+        "afactory",
+        "hakkoda-maru"
+      ],
+      "view": {
+        "center": [
+          140.73801,
+          40.83063
+        ],
+        "span": 1300,
+        "depth": 1000
+      },
+      "segments": [
+        [
+          [
+            140.740974,
+            40.82969
+          ],
+          [
+            140.735934,
+            40.82955
+          ]
+        ],
+        [
+          [
+            140.735934,
+            40.82955
+          ],
+          [
+            140.735046,
+            40.830256
+          ]
+        ],
+        [
+          [
+            140.735046,
+            40.830256
+          ],
+          [
+            140.736551,
+            40.831711
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "shin",
+      "names": {
+        "zh-Hant": "新青森・三內丸山",
+        "ja": "新青森・三内丸山",
+        "en": "Shin-Aomori & Sannai-Maruyama"
+      },
+      "marker": [
+        140.68,
+        40.821
+      ],
+      "mode": "aerial",
+      "stops": [
+        "shin-aomori",
+        "sannai",
+        "art"
+      ],
+      "view": {
+        "center": [
+          140.697267,
+          40.817625
+        ],
+        "span": 1300,
+        "depth": 3459
+      },
+      "segments": [
+        [
+          [
+            140.693648,
+            40.827959
+          ],
+          [
+            140.698313,
+            40.810601
+          ]
+        ],
+        [
+          [
+            140.698313,
+            40.810601
+          ],
+          [
+            140.700886,
+            40.807292
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "asamushi",
+      "names": {
+        "zh-Hant": "淺蟲海岸",
+        "ja": "浅虫海岸",
+        "en": "Asamushi Coast"
+      },
+      "marker": [
+        140.863,
+        40.898
+      ],
+      "mode": "aerial",
+      "stops": [
+        "asamushi",
+        "asamushi-aquarium"
+      ],
+      "view": {
+        "center": [
+          140.861356,
+          40.896369
+        ],
+        "span": 1300,
+        "depth": 1000
+      },
+      "segments": [
+        [
+          [
+            140.859876,
+            40.895179
+          ],
+          [
+            140.862835,
+            40.897559
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "hakkoda",
+      "names": {
+        "zh-Hant": "八甲田・酸湯",
+        "ja": "八甲田・酸ヶ湯",
+        "en": "Hakkoda & Sukayu"
+      },
+      "marker": [
+        140.818,
+        40.686
+      ],
+      "mode": "aerial",
+      "stops": [
+        "jomon-komakino",
+        "hakkoda",
+        "sukayu",
+        "jogakura"
+      ],
+      "view": {
+        "center": [
+          140.793359,
+          40.694083
+        ],
+        "span": 13871,
+        "depth": 12819
+      },
+      "segments": [
+        [
+          [
+            140.727841,
+            40.737557
+          ],
+          [
+            140.858876,
+            40.675867
+          ]
+        ],
+        [
+          [
+            140.858876,
+            40.675867
+          ],
+          [
+            140.850486,
+            40.650608
+          ]
+        ],
+        [
+          [
+            140.850486,
+            40.650608
+          ],
+          [
+            140.825911,
+            40.650642
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "namioka",
+      "names": {
+        "zh-Hant": "浪岡",
+        "ja": "浪岡",
+        "en": "Namioka"
+      },
+      "marker": [
+        140.587,
+        40.714
+      ],
+      "mode": "aerial",
+      "stops": [
+        "namioka-station",
+        "namioka-castle"
+      ],
+      "view": {
+        "center": [
+          140.592879,
+          40.714021
+        ],
+        "span": 2806,
+        "depth": 1562
+      },
+      "segments": [
+        [
+          [
+            140.58122,
+            40.710403
+          ],
+          [
+            140.604539,
+            40.717639
+          ]
+        ]
+      ]
+    }
+  ],
+  "photoCredits": {
+    "aspam": {
+      "file": "aspam.webp",
+      "title": "Sceanery of the Aomori Waterfront 20200621.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sceanery_of_the_Aomori_Waterfront_20200621.jpg",
+      "author": "掬茶",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": {
+        "zh-Hant": "青森灣海面、跨海大橋與三角形的 ASPAM",
+        "ja": "青森湾の海面、青森ベイブリッジと三角形のアスパム",
+        "en": "Aomori Bay, Aomori Bay Bridge and the triangular ASPAM building"
+      }
+    },
+    "aspam-building": {
+      "file": "aspam-building.webp",
+      "title": "ASPAM 20200621a.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:ASPAM_20200621a.jpg",
+      "author": "掬茶",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": {
+        "zh-Hant": "青森縣觀光物產館 ASPAM 的三角形建築外觀",
+        "ja": "三角形をした青森県観光物産館アスパムの外観",
+        "en": "The triangular exterior of the Aomori Prefectural Tourism Center ASPAM"
+      }
+    },
+    "aspam-night": {
+      "file": "aspam-night.webp",
+      "title": "Aomori bay.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Aomori_bay.jpg",
+      "author": "Angaurits",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": {
+        "zh-Hant": "夜色中的青森灣跨海大橋與 ASPAM",
+        "ja": "夜の青森ベイブリッジとアスパム",
+        "en": "Aomori Bay Bridge and ASPAM after dark"
+      },
+      "time": "night"
+    },
+    "nebuta": {
+      "file": "nebuta.webp",
+      "title": "Nebuta Museum Wa Rasse 20200621.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nebuta_Museum_Wa_Rasse_20200621.jpg",
+      "author": "掬茶",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": {
+        "zh-Hant": "睡魔之家 Wa Rasse 的紅色建築外牆",
+        "ja": "ねぶたの家 ワ・ラッセの赤い外壁",
+        "en": "The red exterior of Nebuta Museum Wa Rasse"
+      }
+    },
+    "afactory": {
+      "file": "afactory.webp",
+      "title": "A-Factory 20200621.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:A-Factory_20200621.jpg",
+      "author": "掬茶",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": {
+        "zh-Hant": "青森港旁的 A-FACTORY 建築外觀",
+        "ja": "青森港のそばにあるA-FACTORYの外観",
+        "en": "A-FACTORY seen from the Aomori waterfront"
+      }
+    },
+    "hakkoda-maru": {
+      "file": "hakkoda-maru.webp",
+      "title": "Hakkoda Maru moored at the port of Aomori 20200621a.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Hakkoda_Maru_moored_at_the_port_of_Aomori_20200621a.jpg",
+      "author": "掬茶",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": {
+        "zh-Hant": "停靠青森港的黃色青函連絡船八甲田丸",
+        "ja": "青森港に係留された黄色の青函連絡船・八甲田丸",
+        "en": "The yellow Hakkoda Maru ferry moored in Aomori Port"
+      }
+    },
+    "shin-aomori": {
+      "file": "shin-aomori.webp",
+      "title": "JRE Shin-Aomori-STA East.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:JRE_Shin-Aomori-STA_East.jpg",
+      "author": "MaedaAkihiko",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": {
+        "zh-Hant": "新青森站的站房外觀",
+        "ja": "新青森駅の駅舎外観",
+        "en": "The exterior of Shin-Aomori Station"
+      }
+    },
+    "sannai": {
+      "file": "sannai.webp",
+      "title": "Pit houses (Sannai Maruyama Site).JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Pit_houses_(Sannai_Maruyama_Site).JPG",
+      "author": "Abasaa",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "alt": {
+        "zh-Hant": "三內丸山遺跡草地上的繩文半地穴住居復原",
+        "ja": "三内丸山遺跡の草地に復元された縄文の竪穴住居",
+        "en": "Reconstructed Jomon pit dwellings in the grassland at the Sannai-Maruyama Site"
+      }
+    },
+    "art": {
+      "file": "art.webp",
+      "title": "Aomori Museum of Art, Entrance.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Aomori_Museum_of_Art,_Entrance.jpg",
+      "author": "yisris / Yuichi",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "alt": {
+        "zh-Hant": "青森縣立美術館的白色入口與外牆",
+        "ja": "青森県立美術館の白い入口と外壁",
+        "en": "The white entrance and exterior of the Aomori Museum of Art"
+      }
+    },
+    "asamushi": {
+      "file": "asamushi.webp",
+      "title": "Aomori Bay Asamushi Onsen Japan02bs5.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Aomori_Bay_Asamushi_Onsen_Japan02bs5.jpg",
+      "license": "CC BY 2.5",
+      "author": "663highland",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+      "alt": {
+        "zh-Hant": "淺蟲溫泉海岸望向夕陽下的青森灣",
+        "ja": "浅虫温泉の海岸から望む夕暮れの青森湾",
+        "en": "Sunset over Aomori Bay from the waterfront of Asamushi Onsen"
+      }
+    },
+    "asamushi-aquarium": {
+      "file": "asamushi-aquarium.webp",
+      "title": "Asamushi Aquarium-2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Asamushi_Aquarium-2.jpg",
+      "license": "CC0",
+      "author": "Drivephotographer",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "alt": {
+        "zh-Hant": "青森縣營淺蟲水族館",
+        "ja": "青森県営浅虫水族館",
+        "en": "Asamushi Aquarium in Aomori"
+      }
+    },
+    "jomon-komakino": {
+      "file": "jomon-komakino.webp",
+      "title": "Komakino site 20180826 stitch x6.JPG",
+      "source": "https://commons.wikimedia.org/wiki/File:Komakino_site_20180826_stitch_x6.JPG",
+      "author": "あおもりくま at Japanese Wikipedia",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": {
+        "zh-Hant": "小牧野遺跡林間草地上的繩文環狀列石",
+        "ja": "小牧野遺跡の林に囲まれた草地に残る縄文の環状列石",
+        "en": "Jomon stone circles in a woodland clearing at the Komakino Site"
+      }
+    },
+    "hakkoda": {
+      "file": "hakkoda.webp",
+      "title": "Hakkoda Ropeway Cable Car (50567742193).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Hakkoda_Ropeway_Cable_Car_(50567742193).jpg",
+      "license": "CC BY 2.0",
+      "author": "Real Estate Japan from Tokyo, Japan",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "alt": {
+        "zh-Hant": "八甲田纜車的車廂",
+        "ja": "八甲田ロープウェーのゴンドラ",
+        "en": "A gondola on the Hakkoda Ropeway"
+      }
+    },
+    "hakkoda-alt-1": {
+      "file": "hakkoda-alt-1.webp",
+      "title": "Hakkoda Ropeway near the summit station.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Hakkoda_Ropeway_near_the_summit_station.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Marho",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": {
+        "zh-Hant": "八甲田纜車山頂公園站附近的雪地與樹冰",
+        "ja": "八甲田ロープウェー山頂公園駅付近の雪原と樹氷",
+        "en": "Snow and frost-covered trees near the summit station of the Hakkoda Ropeway"
+      }
+    },
+    "sukayu": {
+      "file": "sukayu.webp",
+      "title": "Sukayu Onsen 01.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sukayu_Onsen_01.jpg",
+      "license": "CC BY-SA 2.1 jp",
+      "author": "ゆ＾ω＾び",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en",
+      "alt": {
+        "zh-Hant": "雪山圍繞的酸湯溫泉旅館",
+        "ja": "雪山に囲まれた酸ヶ湯温泉旅館",
+        "en": "Sukayu Onsen lodge surrounded by snowy hills"
+      }
+    },
+    "jogakura": {
+      "file": "jogakura.webp",
+      "title": "Jōgakura Bridge in autumn-1.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:J%C5%8Dgakura_Bridge_in_autumn-1.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Mccunicano",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": {
+        "zh-Hant": "秋季城倉大橋跨越山間溪谷",
+        "ja": "秋の城ヶ倉大橋と山あいの渓谷",
+        "en": "Jogakura Bridge spanning a wooded gorge in autumn"
+      }
+    },
+    "namioka-station": {
+      "file": "namioka-station.webp",
+      "title": "JR East Namioka Station building in Aomori City, Aomori Pref.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:JR_East_Namioka_Station_building_in_Aomori_City,_Aomori_Pref.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "Mister0124",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": {
+        "zh-Hant": "JR 浪岡站的站舍外觀",
+        "ja": "JR浪岡駅の駅舎外観",
+        "en": "Exterior of JR Namioka Station"
+      }
+    },
+    "namioka-station-alt-1": {
+      "file": "namioka-station-alt-1.webp",
+      "title": "Apple tree in Appiness.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Apple_tree_in_Appiness.jpg",
+      "license": "CC BY-SA 3.0",
+      "author": "Angaurits",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": {
+        "zh-Hant": "浪岡站旁交流中心展示的蘋果樹",
+        "ja": "浪岡駅に隣接する交流センターに展示されたリンゴの木",
+        "en": "An apple tree on display at the visitor center next to Namioka Station"
+      }
+    },
+    "namioka-castle": {
+      "file": "namioka-castle.webp",
+      "title": "Namioka Castle site.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Namioka_Castle_site.jpg",
+      "license": "CC BY-SA 4.0",
+      "author": "MChew",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": {
+        "zh-Hant": "青森市浪岡城跡",
+        "ja": "青森市の浪岡城跡",
+        "en": "The site of Namioka Castle in Aomori"
+      }
+    }
+  },
+  "stops": [
+    {
+      "id": "aspam",
+      "area": "bay",
+      "coordinates": [
+        140.740974,
+        40.82969
+      ],
+      "source": "https://www.aomori-kanko.or.jp/aspam/",
+      "thumbnail": "aspam-thumb.webp",
+      "photos": [
+        "aspam",
+        "aspam-building",
+        "aspam-night"
+      ],
+      "zh-Hant": {
+        "name": "青森縣觀光物產館 ASPAM",
+        "type": "港灣地標",
+        "subtitle": "陸奧灣畔的三角形建築",
+        "story": "這座三角形建築是青森港岸的地標，館內可認識青森縣的特產和工藝。從展望台向外看，陸奧灣、港區和市街依序展開，也能辨認青森站旁的海灣大橋。"
+      },
+      "ja": {
+        "name": "青森県観光物産館アスパム",
+        "type": "港のランドマーク",
+        "subtitle": "陸奥湾に面した三角形の建物",
+        "story": "青森港の目印となる三角形の建物で、館内では県の特産品や工芸に触れられます。展望台からは陸奥湾、港、市街地が広がり、青森駅近くのベイブリッジも見渡せます。"
+      },
+      "en": {
+        "name": "Aomori Tourist Center ASPAM",
+        "type": "Waterfront landmark",
+        "subtitle": "A triangular landmark on Mutsu Bay",
+        "story": "This triangular building marks the Aomori waterfront. Inside, visitors can see local products and crafts. The observation deck looks out across Mutsu Bay, the harbor and the city, including the Bay Bridge beside Aomori Station."
+      },
+      "nightPhoto": "aspam-night"
+    },
+    {
+      "id": "nebuta",
+      "area": "bay",
+      "coordinates": [
+        140.735934,
+        40.82955
+      ],
+      "source": "https://www.nebuta.jp/warasse/",
+      "thumbnail": "nebuta-thumb.webp",
+      "photos": [
+        "nebuta"
+      ],
+      "zh-Hant": {
+        "name": "睡魔之家 WA RASSE",
+        "type": "祭典博物館",
+        "subtitle": "走近參與祭典的大型燈籠",
+        "story": "青森睡魔祭以繪製、塑形並點亮的大型燈籠聞名。這座車站旁的展館保存曾參與祭典的花車，也介紹工匠如何把紙、骨架、色彩與燈光結合。"
+      },
+      "ja": {
+        "name": "ねぶたの家 ワ・ラッセ",
+        "type": "祭りの博物館",
+        "subtitle": "祭りに出陣した大型ねぶたを見る",
+        "story": "青森ねぶた祭では、骨組みに紙を貼り、絵を描いた大型ねぶたが明かりを灯して街を進みます。駅前のこの施設では、実際に出陣したねぶたや、制作の工程を紹介しています。"
+      },
+      "en": {
+        "name": "Nebuta Museum WA RASSE",
+        "type": "Festival museum",
+        "subtitle": "See lantern floats from the festival",
+        "story": "In the Aomori Nebuta Festival, large illuminated floats travel through the streets. At this museum beside the station, visitors can see floats used in the festival and learn how makers combine frames, paper, paint and light."
+      }
+    },
+    {
+      "id": "afactory",
+      "area": "bay",
+      "coordinates": [
+        140.735046,
+        40.830256
+      ],
+      "source": "https://afactory-abc.com/",
+      "thumbnail": "afactory-thumb.webp",
+      "photos": [
+        "afactory"
+      ],
+      "zh-Hant": {
+        "name": "A-FACTORY",
+        "type": "地方物產",
+        "subtitle": "從港邊認識青森蘋果",
+        "story": "海邊的市場型設施匯集青森地方物產，並設有以青森產蘋果釀造蘋果酒的工房。從建築外的步道可接續看港景。"
+      },
+      "ja": {
+        "name": "A-FACTORY",
+        "type": "地域の物産",
+        "subtitle": "港のそばで青森のりんごを知る",
+        "story": "海辺のマーケットに青森の特産品が集まり、県産りんごを使ったシードルの工房もあります。建物の外へ出ると、水辺の散策路が続きます。"
+      },
+      "en": {
+        "name": "A-FACTORY",
+        "type": "Local products",
+        "subtitle": "Discover Aomori apples by the harbor",
+        "story": "This waterfront market brings together regional specialties and houses a cidery that uses Aomori-grown apples. The walkway outside continues along the harbor."
+      }
+    },
+    {
+      "id": "hakkoda-maru",
+      "area": "bay",
+      "coordinates": [
+        140.736551,
+        40.831711
+      ],
+      "source": "https://global.atca.info/bay-area-area-surrounding-aomori-station/",
+      "thumbnail": "hakkoda-maru-thumb.webp",
+      "photos": [
+        "hakkoda-maru"
+      ],
+      "zh-Hant": {
+        "name": "青函連絡船紀念船・八甲田丸",
+        "type": "鐵道與海運",
+        "subtitle": "曾載著列車渡過津輕海峽",
+        "story": "八甲田丸曾在青森與函館之間運送旅客與鐵路車輛。退役後停靠在青森港，開放參觀船橋和車輛甲板等空間，呈現鐵路曾如何跨越津輕海峽。"
+      },
+      "ja": {
+        "name": "青函連絡船メモリアルシップ 八甲田丸",
+        "type": "鉄道と海運",
+        "subtitle": "鉄道車両を載せて津軽海峡へ",
+        "story": "青森と函館の間で人や鉄道車両を運んだ連絡船です。引退後は青森港に係留され、操舵室や車両甲板などから、鉄道が海峡を渡っていた時代を知ることができます。"
+      },
+      "en": {
+        "name": "Hakkoda Maru Memorial Ship",
+        "type": "Rail and maritime history",
+        "subtitle": "A ferry that carried trains across the strait",
+        "story": "Hakkoda Maru carried people and railway cars between Aomori and Hakodate. The retired ferry remains moored in Aomori, where its bridge and vehicle deck show how the railway once crossed the Tsugaru Strait."
+      }
+    },
+    {
+      "id": "shin-aomori",
+      "area": "shin",
+      "coordinates": [
+        140.693648,
+        40.827959
+      ],
+      "source": "https://www.jreast.co.jp/estation/station/info.aspx?StationCd=854",
+      "thumbnail": "shin-aomori-thumb.webp",
+      "photos": [
+        "shin-aomori"
+      ],
+      "zh-Hant": {
+        "name": "新青森站",
+        "type": "新幹線車站",
+        "subtitle": "青森市西側的新幹線門戶",
+        "story": "新青森站位於青森市石江，是東北新幹線與北海道新幹線的接點。若要前往青森站港灣，可轉乘奧羽本線；三內丸山遺址和青森縣立美術館也位於市區西側。"
+      },
+      "ja": {
+        "name": "新青森駅",
+        "type": "新幹線の駅",
+        "subtitle": "青森市西部の新幹線玄関口",
+        "story": "青森市石江にあり、東北新幹線と北海道新幹線が接続します。港に近い青森駅へは奥羽本線で乗り継げます。三内丸山遺跡と県立美術館も市の西側にあります。"
+      },
+      "en": {
+        "name": "Shin-Aomori Station",
+        "type": "Shinkansen station",
+        "subtitle": "A high-speed rail gateway on the west side",
+        "story": "The Tohoku and Hokkaido Shinkansen lines meet here in Ishie. Transfer to the Ōu Main Line for Aomori Station by the harbor. Sannai-Maruyama and the Aomori Museum of Art are also on the west side of the city."
+      }
+    },
+    {
+      "id": "sannai",
+      "area": "shin",
+      "coordinates": [
+        140.698313,
+        40.810601
+      ],
+      "source": "https://jomon-japan.jp/en/learn/jomon-sites/sannai-maruyama",
+      "thumbnail": "sannai-thumb.webp",
+      "photos": [
+        "sannai"
+      ],
+      "zh-Hant": {
+        "name": "三內丸山遺址",
+        "type": "繩文世界遺產",
+        "subtitle": "重現長期定居的繩文聚落",
+        "story": "這裡出土了半地穴建築、墓葬與柱穴等遺構。漫步在復原的建築之間，可以理解繩文居民如何在此長期生活。遺址是北海道與北東北繩文遺跡群的一部分。"
+      },
+      "ja": {
+        "name": "三内丸山遺跡",
+        "type": "縄文の世界遺産",
+        "subtitle": "長く暮らした縄文の集落",
+        "story": "竪穴建物跡、墓、柱穴などが発見された集落遺跡です。復元建物を歩いてめぐると、縄文の人々の定住生活を想像できます。北海道・北東北の縄文遺跡群の構成資産です。"
+      },
+      "en": {
+        "name": "Sannai-Maruyama Site",
+        "type": "Jomon World Heritage site",
+        "subtitle": "A Jomon community built to last",
+        "story": "Pit dwellings, graves and postholes show how people lived here over long periods. Reconstructions give a sense of the settlement’s layout. It is part of the Jomon Prehistoric Sites in Northern Japan."
+      }
+    },
+    {
+      "id": "art",
+      "area": "shin",
+      "coordinates": [
+        140.700886,
+        40.807292
+      ],
+      "source": "https://www.aomori-museum.jp/about/",
+      "thumbnail": "art-thumb.webp",
+      "photos": [
+        "art"
+      ],
+      "zh-Hant": {
+        "name": "青森縣立美術館",
+        "type": "美術館",
+        "subtitle": "白色展館與青森的藝術",
+        "story": "美術館鄰近三內丸山，白色建築與下沉空間的構成呼應遺址考古發掘的地形。館內收藏與青森有關的藝術作品，也以奈良美智的青森犬聞名。"
+      },
+      "ja": {
+        "name": "青森県立美術館",
+        "type": "美術館",
+        "subtitle": "白い建物で青森ゆかりの美術に出会う",
+        "story": "三内丸山遺跡に隣接し、白い建物と掘り下げた空間は発掘現場の地形を思わせます。青森ゆかりの作品を収蔵し、奈良美智の「あおもり犬」でも知られています。"
+      },
+      "en": {
+        "name": "Aomori Museum of Art",
+        "type": "Art museum",
+        "subtitle": "A white gallery shaped by its surroundings",
+        "story": "Beside Sannai-Maruyama, the museum’s white volumes and sunken spaces echo an archaeological excavation. It collects art linked to the prefecture and is known for Yoshitomo Nara’s Aomori Dog."
+      }
+    },
+    {
+      "id": "asamushi",
+      "area": "asamushi",
+      "coordinates": [
+        140.859876,
+        40.895179
+      ],
+      "source": "https://www.city.aomori.aomori.jp/bunka_sports_kankou/kankou/1005230/1005243/1005244.html",
+      "thumbnail": "asamushi-thumb.webp",
+      "photos": [
+        "asamushi"
+      ],
+      "zh-Hant": {
+        "name": "淺蟲溫泉海岸",
+        "type": "海岸景觀",
+        "subtitle": "溫泉街旁眺望湯之島",
+        "story": "淺蟲的海岸位於陸奧灣東側，從日落海灘可正面看見湯之島。沿著海邊走，海水、林木與溫泉街在短距離內相接。"
+      },
+      "ja": {
+        "name": "浅虫温泉の海辺",
+        "type": "海岸の景観",
+        "subtitle": "温泉街の海辺から湯の島を眺める",
+        "story": "陸奥湾の東側にある浅虫の海辺です。サンセットビーチの正面に湯の島が見え、海沿いを歩くと水辺と山の緑、温泉街が近くにあることが分かります。"
+      },
+      "en": {
+        "name": "Asamushi Onsen Waterfront",
+        "type": "Coastal scenery",
+        "subtitle": "Look toward Yunoshima from a hot-spring town",
+        "story": "On the eastern side of Mutsu Bay, Asamushi’s Sunset Beach faces Yunoshima Island. Along the waterfront, the bay, wooded slopes and hot-spring town sit close together."
+      }
+    },
+    {
+      "id": "asamushi-aquarium",
+      "area": "asamushi",
+      "coordinates": [
+        140.862835,
+        40.897559
+      ],
+      "source": "https://aomori-tourism.com/en/spot/detail_98.html",
+      "thumbnail": "asamushi-aquarium-thumb.webp",
+      "photos": [
+        "asamushi-aquarium"
+      ],
+      "zh-Hant": {
+        "name": "淺蟲水族館",
+        "type": "水族館",
+        "subtitle": "從陸奧灣出發認識水域生物",
+        "story": "位於淺蟲海岸附近的水族館，以陸奧灣的水下生態為入口，也介紹其他地區的水生動物。走過隧道水槽時，可從下方觀察魚群。"
+      },
+      "ja": {
+        "name": "浅虫水族館",
+        "type": "水族館",
+        "subtitle": "陸奥湾から水の生き物を知る",
+        "story": "浅虫の海岸近くにある水族館です。陸奥湾の水中環境をはじめ、さまざまな地域の水生生物を紹介しています。トンネル水槽では魚が泳ぐ様子を下から観察できます。"
+      },
+      "en": {
+        "name": "Asamushi Aquarium",
+        "type": "Aquarium",
+        "subtitle": "Meet aquatic life from Mutsu Bay and beyond",
+        "story": "Near the Asamushi waterfront, the aquarium introduces life in Mutsu Bay and other aquatic habitats. A tunnel tank lets visitors look up at fish as they swim overhead."
+      }
+    },
+    {
+      "id": "jomon-komakino",
+      "area": "hakkoda",
+      "coordinates": [
+        140.727841,
+        40.737557
+      ],
+      "source": "https://jomon-japan.jp/en/learn/jomon-sites/komakino",
+      "thumbnail": "jomon-komakino-thumb.webp",
+      "photos": [
+        "jomon-komakino"
+      ],
+      "zh-Hant": {
+        "name": "小牧野遺址",
+        "type": "繩文世界遺產",
+        "subtitle": "山麓台地上的環狀列石",
+        "story": "小牧野的石圈座落於青森市南側丘陵台地。石塊以直立和平放方式排列，是理解繩文社群如何共同整地、運石與營造場所的線索。"
+      },
+      "ja": {
+        "name": "小牧野遺跡",
+        "type": "縄文の世界遺産",
+        "subtitle": "山裾の台地に残る環状列石",
+        "story": "青森市南部の丘陵台地に石の輪が残ります。石を立てたり横に置いたりして並べた構造は、縄文の人々が地面を整え、石を運び、場を造ったことを伝えます。"
+      },
+      "en": {
+        "name": "Komakino Site",
+        "type": "Jomon World Heritage site",
+        "subtitle": "Stone circles on a foothill terrace",
+        "story": "On a terrace south of the city, upright and horizontal stones form circular arrangements. They preserve evidence of the work Jomon communities put into preparing the ground and moving and placing stone."
+      }
+    },
+    {
+      "id": "hakkoda",
+      "area": "hakkoda",
+      "coordinates": [
+        140.858876,
+        40.675867
+      ],
+      "source": "https://aomori-tourism.com/spot/detail_122.html",
+      "thumbnail": "hakkoda-thumb.webp",
+      "photos": [
+        "hakkoda",
+        "hakkoda-alt-1"
+      ],
+      "zh-Hant": {
+        "name": "八甲田纜車",
+        "type": "山岳景觀",
+        "subtitle": "由山麓上行看見八甲田山勢",
+        "story": "纜車將山麓與田茂萢岳附近的山頂站相連。由纜車看出去，林木與山谷隨高度變換，天候開闊時還可遠望青森平原和灣岸。"
+      },
+      "ja": {
+        "name": "八甲田ロープウェー",
+        "type": "山岳景観",
+        "subtitle": "山麓から八甲田の山並みへ",
+        "story": "ロープウェーは山麓と田茂萢岳付近の山頂駅を結びます。高度が上がるにつれ森や谷の表情が変わり、視界が開ければ青森平野と湾岸も遠くに見えます。"
+      },
+      "en": {
+        "name": "Hakkoda Ropeway",
+        "type": "Mountain scenery",
+        "subtitle": "Rise from the foothills into the Hakkoda range",
+        "story": "The ropeway links the lower slopes with a station near Mount Tamoyachi. Forests and valleys change as the gondola climbs. On clear days, the Aomori plain and the bay can come into view."
+      }
+    },
+    {
+      "id": "sukayu",
+      "area": "hakkoda",
+      "coordinates": [
+        140.850486,
+        40.650608
+      ],
+      "source": "https://sukayu.jp/",
+      "thumbnail": "sukayu-thumb.webp",
+      "photos": [
+        "sukayu"
+      ],
+      "zh-Hant": {
+        "name": "酸湯溫泉",
+        "type": "山間溫泉",
+        "subtitle": "八甲田山中的木造湯宿",
+        "story": "酸湯位於八甲田山區，傳統木造湯宿以檜葉千人浴場著稱。溫泉與周圍山林、雪季景觀緊密相連，是認識青森山地湯治文化的一站。"
+      },
+      "ja": {
+        "name": "酸ヶ湯温泉",
+        "type": "山の温泉",
+        "subtitle": "八甲田の森に建つ木造の湯宿",
+        "story": "八甲田の山中にあり、木造の湯宿とヒバ千人風呂で知られます。季節ごとに色を変える山林と雪深い風景の中で、青森の湯治文化が受け継がれています。"
+      },
+      "en": {
+        "name": "Sukayu Onsen",
+        "type": "Mountain hot spring",
+        "subtitle": "A wooden bathhouse in the Hakkoda mountains",
+        "story": "Sukayu is known for its traditional wooden lodging and large hiba-wood bathing hall. Its forest setting and snowy winters are part of the landscape in which Aomori’s therapeutic bathing tradition developed."
+      }
+    },
+    {
+      "id": "jogakura",
+      "area": "hakkoda",
+      "coordinates": [
+        140.825911,
+        40.650642
+      ],
+      "source": "https://aomori-tourism.com/spot/detail_130.html",
+      "thumbnail": "jogakura-thumb.webp",
+      "photos": [
+        "jogakura"
+      ],
+      "zh-Hant": {
+        "name": "城倉大橋",
+        "type": "峽谷展望",
+        "subtitle": "從拱橋俯瞰八甲田深谷",
+        "story": "城倉大橋以拱形結構跨越山谷。從橋邊望下去，可看見溪流、岩壁及沿谷坡生長的樹林，秋天尤其能辨認山谷不同高度的色彩。"
+      },
+      "ja": {
+        "name": "城ヶ倉大橋",
+        "type": "渓谷の眺め",
+        "subtitle": "アーチ橋から八甲田の深い谷を望む",
+        "story": "アーチ構造で山あいの渓谷をまたぐ橋です。見下ろすと流れ、岩壁、斜面の森が重なり、秋には谷の高さによって異なる木々の色が見られます。"
+      },
+      "en": {
+        "name": "Jogakura Bridge",
+        "type": "Gorge viewpoint",
+        "subtitle": "An arch bridge above a deep mountain valley",
+        "story": "The bridge spans the gorge on an arch. From above, the stream, rock walls and wooded slopes sit at different levels. Autumn brings color to the full depth of the valley."
+      }
+    },
+    {
+      "id": "namioka-station",
+      "area": "namioka",
+      "coordinates": [
+        140.58122,
+        40.710403
+      ],
+      "source": "https://www.city.aomori.aomori.jp/bunka_sports_kankou/kankou/1005212/1005359/1005360.html",
+      "thumbnail": "namioka-station-thumb.webp",
+      "photos": [
+        "namioka-station",
+        "namioka-station-alt-1"
+      ],
+      "zh-Hant": {
+        "name": "浪岡站・交流中心 Apines",
+        "type": "地方交流設施",
+        "subtitle": "從車站認識浪岡與蘋果產地",
+        "story": "浪岡站旁的交流中心「Apines」是認識這一帶的起點。浪岡與蘋果栽培關係密切，從站前進入街區，還可接續探訪浪岡的中世遺跡。"
+      },
+      "ja": {
+        "name": "浪岡駅・交流センターあぴねす",
+        "type": "地域交流施設",
+        "subtitle": "駅から浪岡とりんごの里を知る",
+        "story": "浪岡駅に隣接する交流センター「あぴねす」は、地域を知る出発点です。りんご栽培が身近な浪岡では、駅前から町へ入って中世の史跡にも足を延ばせます。"
+      },
+      "en": {
+        "name": "Namioka Station & Apines Center",
+        "type": "Community and visitor center",
+        "subtitle": "An introduction to Namioka and its orchards",
+        "story": "The Apines exchange center beside Namioka Station is a starting point for learning about an area closely linked with apple growing. The town also offers access to Namioka’s medieval sites."
+      }
+    },
+    {
+      "id": "namioka-castle",
+      "area": "namioka",
+      "coordinates": [
+        140.604539,
+        40.717639
+      ],
+      "source": "https://www.city.aomori.aomori.jp/bunka_sports_kankou/kankou/1005212/1005359/1005360.html",
+      "thumbnail": "namioka-castle-thumb.webp",
+      "photos": [
+        "namioka-castle"
+      ],
+      "zh-Hant": {
+        "name": "浪岡城跡",
+        "type": "中世城郭史跡",
+        "subtitle": "從壕溝與土壘閱讀中世城郭",
+        "story": "浪岡城曾是浪岡北畠氏的據點。如今可以沿草地辨識曲輪、壕溝與土壘的界線，看到中世城館如何運用浪岡川旁的地形。"
+      },
+      "ja": {
+        "name": "浪岡城跡",
+        "type": "中世城館の史跡",
+        "subtitle": "堀と土塁に中世の城を読む",
+        "story": "浪岡北畠氏の拠点となった城です。現在は草地に残る郭、堀、土塁をたどり、浪岡川沿いの地形をどのように生かしたかを知ることができます。"
+      },
+      "en": {
+        "name": "Namioka Castle Ruins",
+        "type": "Medieval castle site",
+        "subtitle": "Read a castle’s layout in its earthworks",
+        "story": "The Namioka Kitabatake clan used this castle as its base. The grassy enclosures, moats and embankments still show how a medieval stronghold used the terrain beside the Namioka River."
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "aomori-guide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "青森與新青森的靜態沉浸式旅遊網站",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

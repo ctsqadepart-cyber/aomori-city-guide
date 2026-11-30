@@ -1,0 +1,5 @@
+<!-- 以 ASPAM 三角外觀與海灣為意象。 -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <rect x="1" y="1" width="46" height="46" rx="13" fill="#ffae8e"/>
+  <path d="M10 33 24 8l14 25H10Zm4-7h20M8 40c4 0 5-2 8-2s5 2 8 2 5-2 8-2 4 2 8 2" fill="none" stroke="#331a16" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
